@@ -1,0 +1,513 @@
+[
+    {
+      "id": 1,
+      "country": "Italie",
+      "image01":"https://images.pexels.com/photos/5227440/pexels-photo-5227440.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/356966/pexels-photo-356966.jpeg?auto=compress&cs=tinysrgb&dpr=3&h=750&w=1260",
+      "image03": "https://images.pexels.com/photos/5864071/pexels-photo-5864071.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      
+      "foodName01": "Lasagnes",
+      "foodName02": "Spaghettis au pesto",
+      "foodName03": "Pizza",
+
+      "food01": "https://www.tendriade.fr/wp-content/uploads/visuel-lasagne-768x576.jpg",
+      "food02": "http://couteaux-et-tirebouchons.com/wp-content/uploads/2016/03/Pates-au-pesto-genovese-basilic-recette-italienne-e1589311775864.jpg",
+      "food03": "https://content-images.weber.com/content/Pizza-italienne.png?auto=compress,format&w=750",
+        
+      "story01": "Le Colisée, à l'origine amphithéâtre Flavien, est un immense amphithéâtre ovoide situé dans le centre de la ville de Rome, entre l'Esquilin et le Caelius, le plus grand jamais construit dans l'Empire romain. Il est l'une des plus grandes oeuvres de l'architecture et de l'ingénierie romaines." ,
+      "story02": "La tour de Pise (en italien : torre di Pisa) est le campanile de la cathédrale Notre-Dame de l'Assomption de Pise, en Toscane (Italie). Elle est située à proximité du chevet de la cathédrale et fait partie des monuments de la piazza dei Miracoli (la 'place des Miracles'), inscrit au patrimoine mondial de l'UNESCO.",
+      "story03": "La fontaine de Trevi est la plus grande et une des plus célébrités fontaines de Rome. Réalisée entre 1732 et 1762, elle est située dans le rione de Trevi, sur la Piazza di Trevi, et est adossée au palais Poli. " ,
+      
+      "monumentName01": "Le Colisée",
+      "monumentName02": "La tour de Pise",
+      "monumentName03": "La fontaine de Trevi",
+
+      "monument01": "https://images.pexels.com/photos/356966/pexels-photo-356966.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260",
+      "monument02": "https://images.pexels.com/photos/4026103/pexels-photo-4026103.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260",
+      "monument03": "https://images.pexels.com/photos/4558416/pexels-photo-4558416.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260",
+      
+      "date01": "70 ap. J.-C.",
+      "date02": "9 août 1173",
+      "date03": "Entre 1732 et 1762",
+      
+      "recette01": [
+        "Les lasagnes sont des pâtes alimentaires en forme de larges plaques. Il s'agit également de la préparation utilisant ces mêmes pâtes et généralement faite de couches alternées de pâtes, fromage et d'une sauce tomate avec de la viande (avec sauce béchamel).Elles sont d origine italienne, notablement de Bologne. Le mot italien lasagna est dérivé du grec ancien λάσανα / lásana qui signifie « trépied de cuisine ». Ce mot fut ensuite employé par les Romains pour désigner un récipient de cuisson, le lasanum. Les Italiens employèrent ensuite le mot pour désigner le plat dans lequel les lasagnes étaient faites. Maintenant, le mot lasagna (lasagne au pluriel) ne désigne plus que la préparation.Les premières références aux lasagnes datent du XIIIe siècle. Les recettes de cette époque n'utilisaient pas de tomates qui étaient alors inconnues en Europe.Les lasagnes vertes (lasagne verdi) sont une variante des pâtes auxquelles des épinards ont été ajoutés.Selon les recettes, différents fromages sont utilisés ; le plus souvent de la ricotta, de la mozzarella ou du parmesan."
+      ],
+      "recette02": [
+        "1 cuillère à soupe d'huile d'olive",
+        "4 tranches de lardons fumés finement hachés",
+        "2 oignons moyens, finement hachés",
+        "2 carottes, parées et hachées finement",
+        "2 branches de céleri finement hachées",
+        "2 gousses d'ail finement hachées",
+        "2-3 brins de feuilles de romarin cueillies et hachées finement",
+        "500g de boeuf haché",
+        "Pour la sauce bolognaise",
+        "2 boîtes de 400 g de tomates italiennes",
+        "petit paquet de feuilles de basilic cueillies, finement hachées aux ¾ et le reste laissé entier pour la garniture",
+        "1 cuillère à café d'origan séché",
+        "2 feuilles de laurier frais",
+        "2 cuillères à soupe de purée de tomates",
+        "1 cube de bouillon de boeuf",
+        "1 piment rouge épépiné et haché finement (facultatif)",
+        "125ml de vin rouge",
+        "6 tomates cerises coupées en deux",
+        "Pour assaisonner et servir",
+        "75g de parmesan râpé, plus extra pour servir",
+        "400g de spaghettis"
+      ],
+      "recette03": [
+        "1/2 tasse d'oignon haché",
+        "2 cuillères à soupe de pesto",
+        "2 cuillères à soupe d'huile d'olive",
+        "2 cuillères à soupe de parmesan râpé",
+        "1 paquet de pâtes (16 onces)",
+        "sel au goût",
+        "poivre noir moulu au goût"
+      ] 
+    },
+    {
+      "id": 2,
+      "pays": "Afrique du Sud",
+      "image01": "https://images.pexels.com/photos/963713/pexels-photo-963713.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/59989/elephant-herd-of-elephants-african-bush-elephant-africa-59989.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/3889929/pexels-photo-3889929.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+
+      "foodName01": "Bobotie",
+      "foodName02": "Koeksisters",
+      "foodName03": "Chakalaka",
+    
+      "food01": "https://assets.afcdn.com/recipe/20180927/82374_w1024h576c1cx683cy1540.webp",
+      "food02": "https://s3.eu-central-1.amazonaws.com/media.quitoque.fr/recipe_w1536_h1024/recipes/images/chakalaka-ragout-de-courge-aux-epices/chakalaka-ragout-de -courge-aux-epices-1.jpg",
+      "food03": "https://img.cuisineaz.com/660x660/2019/04/28/i146793-koeksisters.jpeg"
+      ,
+      "story01": "Robben Island (en anglais) ou Robbeniland (en afrikaans) est une île d'Afrique du Sud, située au large du Cap, à 6,9 km à l'ouest de la côte de Bloubergstrand. UNESCO en 1999, Robben Island était utilisée comme prison, léproserie, hôpital psychiatrique et poste de défense militaire. Au XXe siècle, des opposants noirs au régime de l'apartheid, condamnés à de longues peines, y furent internés, dont trois futurs présidents sud-africains (Nelson Mandela, Kgalema Motlanthe et Jacob Zuma).",
+      "story02": "Le jardin botanique de Kirstenbosch est situé dans la partie la plus aisée de la banlieue du Cap en Afrique du Sud. Ce jardin botanique est l'un des plus renommés au monde grâce à ses collections et à son emplacement exceptionnel.",
+      "story03": "Le parc national de Tsitsikamma est un parc national sud-africain situé dans la province du Cap occidental à côté de la baie de Plettenberg. L'aire marine protégée (AMP) de Tsitsikamma est la plus ancienne au monde, puisqu'elle a été créée en 19641. Le parc couvre une superficie de 298 km2.Ce parc est situé sur une superbe et étroite bande côtière d'environ 5 km de long sur les 70 km de côte bordée d'une part par la mer et d'autre part par la Garden Route.Parc national de Tsitsikamma est délimité à l'ouest par le village de Nature's Valley et à l'est par l'embouchure de la rivière Storms (Storms River Mouth). La vue sur la côte depuis le parc national de Tsitsikamma est spectaculaire, surtout lorsque les vagues font rage.",
+      
+      "monumentName01": "Robben Island",
+      "monumentName02": "Le jardin botanique de Kirstenbosch",
+      "monumentName03": "Parc national de Tsitsikamma",
+
+      "monument01": "https://la1ere.francetvinfo.fr/image/LM7gS_dSM3dyp4RHVwAgPVk-9v0/600x400/outremer/2020/01/06/5e134f28e3eee_071_1184-1430-1253105.jpg",
+      "monument02": "https://media-cdn.tripadvisor.com/media/photo-s/14/8f/4e/38/view-of-mountain.jpg",
+      "monument03": "https://afriquedusud-decouverte.com/wp-content/uploads/2016/07/route-des-jardins-parc-tsitsikamma.jpg"
+      ,
+      "date01": "De 1961 à 1991",
+      "date02": "1913",
+      "date03": "1964" ,
+        
+      "recette01": [
+        "2 tranches de pain blanc",
+        "2 oignons, hachés",
+        "25g de beurre",
+        "2 gousses d'ail écrasées",
+        "Sachet de boeuf haché maigre de 1kg",
+        "2 cuillères à soupe de pâte de curry Madras",
+        "1 cuillère à café d'herbes mélangées séchées",
+        "3 clous de girofle",
+        "5 baies de piment de la Jamaïque",
+        "2 cuillères à soupe de chutney de pêche ou de mangue",
+        "3 cuillères à soupe de sultanine",
+        "6 feuilles de laurier",
+        "Pour la garniture",
+        "300ml de lait entier",
+        "2 gros oeufs"
+      ],
+      "recette02": [
+        "Sirop",
+        "4 tasses (1 litre) de sucre blanc Chelsea",
+        "2 1/2 tasses (625 ml) d'eau",
+        "1 bâton de cannelle",
+        "1 morceau de racine de gingembre frais de 2,5 cm",
+        "1 cuillère à soupe (15 ml) de jus de citron",
+        "1/2 c. à thé (2,5 ml) de crème de tartre",
+        "1/2 cuillère à café de glycérine (facultatif pour les koeksisters extra brillantes)",
+  
+        "Pâte",
+        "4 tasses (4 x 250 ml) de farine de haute qualité",
+        "1/2 cuillère à café (2,5 ml) de sel ",
+        "4 cuillères à café (20 ml) de levure chimique",
+        "1 cuillère à soupe (15 ml) de sucre",
+        "1/4 tasse (60 ml) de beurre",
+        "2 oeufs",
+        "1/2 tasse (125 ml) de lait",
+        "1/2 tasse (125 ml) d'eau"
+      ],
+      "recette03": [
+        "1/4 tasse d'huile de cuisson",
+        "1 oignon moyen coupé en dés",
+        "1-2 cuillère à café de curry en poudre",
+        "2 cuillères à café d'ail haché",
+        "1/2 cuillère à café de thym",
+        "1/2 cuillère à café de paprika fumé",
+        "1 cuillère à café de poivre de Cayenne",
+        "1/2 cuillère à café de gingembre haché",
+        "1-2 tomates",
+        "3-4 tasses de chou tranché",
+        "1 à 2 piments coupés en dés graines enlevées pour moins de piquant",
+        "1 grosse carotte râpée sur le grand côté ou tranchée finement",
+        "1 poivron vert moyen coupé en dés",
+        "1 poivron rouge moyen coupé en dés",
+        "1 14 onces de fèves au lard",
+        "1 cuillère à café de bouillon en poudre facultatif"
+      ]
+    },
+    {
+      "id": 3,
+      "pays": "Jamaïque",
+      "image01": "https://images.pexels.com/photos/6473805/pexels-photo-6473805.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/5005126/pexels-photo-5005126.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/5180526/pexels-photo-5180526.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+
+      "foodName01": "Poulet jerk",
+      "foodName02": "Riz et petits pois",
+      "foodName03": "Akee et poisson salé",
+         
+      "food01": "https://1.bp.blogspot.com/-nSWEuux8iko/Xw4067EKgPI/AAAAAAABQE8/NWvVw7stwSYT4e39V0eSb0a2habrFPd9ACLcBGAsYHQ/s660/poulet-jerk-jamaicain-ou-jerk-chicken.jpg",
+      "food02": "https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F9%2F2016%2F02%2Fjamaïcain -recette-de-riz-et-pois-xl2017.jpg",
+      "Food03": "https://www.seriouseats.com/thmb/zw3MLLp7KeCZeqgblOnsnJ2fug0=/1500x1125/filters:fill(auto,1)/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__2020__09__20200829-saltfish-ackee-vicky-wasik-1-f066e2f6aa5e4ebb84637cfcec31eb5f.jpg"
+      ,
+      "story01": "Marley s'installe alors à Kingston, au 56 Hope Road. Dans cette ancienne bâtisse coloniale qu'il rachète en 1975, il y installe son label, Tuff Gong, et le studio où il enregistrea ses albums en solo, le Tuff Gong Studio. ... Six ans après sa mort, la maison devient le Musée Bob Marley en 1987.",
+      "histoire02": "",
+      "histoire03": "",
+
+      "monumentName01": "Village indigène rastafari",
+      "monumentName02": "Musée Bob Marley",
+      "monumentName03": "Neuf milles",
+      
+      "monument01": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/03/60/4e/bob-marley-museum.jpg?w=1200&h=-1&s=1" ,
+      "monument02": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/87/b5/14/acceso-a-nine-miles.jpg?w=1200&h=-1&s= 1",
+      "monument03": "https://media-cdn.tripadvisor.com/media/photo-s/18/f8/8a/15/rastafari-indigenous.jpg"
+       ,
+      "date01": "1985",
+  
+      "recette01": [
+      "1 oignon moyen, haché grossièrement",
+      "3 oignons verts moyens, hachés",
+      "2 piments Scotch bonnet hachés",
+      "2 gousses d'ail hachées",
+      "1 cuillère à soupe de cinq épices en poudre",
+      "1 cuillère à soupe de baies de piment de la Jamaïque, grossièrement moulues",
+      "1 cuillère à soupe de poivre grossièrement moulu",
+      "1 cuillère à café de thym séché, émietté",
+      "1 cuillère à café de muscade fraîchement râpée",
+      "1 cuillère à café de sel",
+      "1/2 tasse de sauce soja",
+      "1 cuillère à soupe d'huile végétale",
+      "Deux poulets de 3 1/2 à 4 livres, coupés en quartiers"
+      ],
+      "recette02": [
+        "3 tasses d'eau",
+        "1 petit oignon finement haché",
+        "2 oignons verts finement hachés",
+        "3 gousses d'ail hachées",
+        "5 baies de piment de la Jamaïque",
+        "5 brins de thym",
+        "1 piment Scotch bonnet",
+        "1/2 cuillère à café de gingembre frais râpé",
+        "Sel casher",
+        "Poivre noir",
+        "Une boîte de 13,5 onces de lait de coco non sucré",
+        "2 tasses de riz blanc à grains longs"
+      ],
+      "recette03": [
+      "8 onces (225g) de morue salée",
+      "2 cuillères à soupe (30 ml) d'huile neutre, comme le colza ou légume",
+      "2 cuillères à soupe (1 once; 30g) d'oignon jaune coupé en dés, à partir de 1/4 d'oignon",
+      "2 cuillères à soupe bombées (1 once; 30g) de poivron en dés, à partir de 1/2 poivron",
+      "1/2 piment Scotch bonnet, équeuté, épépiné et haché",
+      "2 gousses d'ail hachées",
+      "1 petite tomate (environ 2 onces; 55g), épépinée et coupée en dés",
+      "1 oignon vert (10g), émincé finement",
+      "2 cuillères à soupe (3g) de feuilles et de tiges tendres de thym frais, hachées",
+      "Une boîte de 18 à 20 onces d'ackee",
+      "Sel casher et poivre noir fraîchement moulu",
+      "Avocat en tranches, pour servir"
+      ]
+    },
+    {
+      "id": 4,
+      "pays": "Australie",
+      "image01": "https://images.pexels.com/photos/2097616/pexels-photo-2097616.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/3567163/pexels-photo-3567163.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/4993166/pexels-photo-4993166.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+        
+      "foodName01": "Poulet Parme",
+      "foodName02": "Gouttes de confiture",
+      "foodName03": "Rissols",
+
+      "food01": "https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/delish-202102-airfryerchickenparm-180-ls-1612561654.jpg",
+      "food02": "https://theorganisedhousewife.com.au/wp-content/uploads/2013/09/Delicious-Jam-Drops-cookie-biscuit-recipe.jpg",
+      "food03": "https://img.delicious.com.au/NS8mqC2I/del/2018/04/matt-prestons-worlds-best-rissoles-76593-2.jpg",
+      
+      "story01": "Inauguration en grande pompe en 1973 par la reine Elisabeth II. Sept ans après le départ de Jorn Utzon, l'opera est acheve. En 1973, la reine Elisabeth II l'inaugure officielle, en grande pompe, avec feux d'artifice et la Neuvième symphonie de Beethoven en fond sonore",
+      "story02": "Le phare est le plus puissant d'Australie. Il a une portée de 27 miles marins, soit 50 km. Le cap a été appelé ainsi par le capitaine James Cook le 15 mai 1770 en hommage à John Byron qui avait fait le tour du monde sur son navire le HMS Dolphin entre 1764 et 1766." ,
+      "story03": "Le Newcastle Memorial Walk a été interprété en 2015 pour commémorer le 100e anniversaire du débarquement de l'ANZAC à Gallipoli. En plus d'honorer les sacrifices consentis par les soldats australiens pendant la Première Guerre mondiale, cette date marque également le début de la fabrication de l'acier à Newcastle ; la promenade commémorative de l'ANZAC a été construite avec 64 tonnes d'acier inoxydable pour cette raison." ,
+
+      "monumentName01": "Opéra de Sydney",
+      "monumentName02": "Pont du port de Sydney",
+      "monumentName03": "Pont fonds de commerce",
+
+      "monument01": "https://images.pexels.com/photos/2193300/pexels-photo-2193300.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260",
+      "monument02": "https://images.pexels.com/photos/3569263/pexels-photo-3569263.jpeg?auto=compress&cs=tinysrgb&dpr=3&h=750&w=1260",
+      "monument03": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/64/5d/9c/looking-south-along-the.jpg?w=1200&h=-1&s= 1",
+      
+      "date01": "2 mars 1959",
+      "date02": "15 mai 1770",
+      "date03": "28 juillet 1923",
+      
+      "recette01": [
+        "INGRÉDIENTS",
+        "2 grosses poitrines de poulet désossées",
+        "Sel casher",
+        "Poivre noir fraichement moulu",
+        "1/3 c. de farine tout usage",
+        " 2 gros œufs ",
+        "1 c. chapelure panko",
+        "1/4 c. Parmesan fraîchement râpé",
+        "1 cuillère à café d'origan séché",
+        " 1/2 cc d'ail en poudre",
+        " 1/2 c. à thé de flocons de piment rouge broyés" ,
+        "1 c. de sauce marinara",
+        "1 c. de mozzarella râpée",
+        "Persil fraîchement haché, pour la garniture"
+      ],
+      "recette02": [
+        "200 g de beurre",
+        "150 g de sucre glace",
+        "315 g de farine",
+        "1 oeuf",
+        "1 cuillère à café d'extrait liquide de vanille",
+        "1/2 pot de confiture au choix"
+      ],
+      "recette03": [
+        "1 kg de farine de blé",
+        "150 g de margarine fondue",
+        "10 g de sucre en poudre",
+        "5 œufs entiers",
+        "30 g de levure boulangère déshydratée",
+        "Eau froide",
+        "10 g de sel fin"
+      ]
+    },
+    {
+      "id": 5,
+      "country": "Thaïlande",
+      "image01": "https://media-cdn.tripadvisor.com/media/photo-s/10/6e/65/c8/laab-salade-de-boeuf.jpg",
+      "image02": "https://images.pexels.com/photos/358229/pexels-photo-358229.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/4024726/pexels-photo-4024726.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+      ,
+
+      "foodName01": "Salade laab au boeuf",
+      "foodName02": "Curry vert",
+      "foodName03": "Brochettes de poulet satay",
+
+      "nourriture01": "https://images.pexels.com/photos/2454533/pexels-photo-2454533.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "food02": "https://images.pexels.com/photos/9056984/pexels-photo-9056984.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "nourriture03": "https://images.pexels.com/photos/5424049/pexels-photo-5424049.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+  
+      ,
+      "story01": "Wat Pho (Thai วัด โพธิ์, wát pʰoː), ou Wat Phra Chettuphon (Temple du Bouddha couché), est l'un des plus grands et des plus anciens temples bouddhistes de Bangkok.",
+      "story02": "Le sanctuaire de la vérité (thaï : ปราสาทสัจธรรม) est un musée inachevé à Pattaya, en Thaïlande, qui est un hybride de temple et de château basé sur la période d'Ayutthaya et les croyances bouddhistes et hindoues. Il a été conçu par l'homme d'affaires thaïlandais Lek Viriyaphan[1] dans le style d'Ayutthaya.",
+      "story03": "Wat Chedi Luang (Thai: วัดเจดีย์หลวง, lit. temple du grand stupa ou temple du stupa royal) est un temple bouddhiste situé dans le centre historique de Chiang Mai, en Thaïlande. Les terrains actuels du temple ont été construits à l'origine trois temples - Wat Chedi Luang, Wat Ho Tham et Wat Sukmin.",
+      
+      "monumentName01": "Temple du Bouddha Couché",
+      "monumentName02": "Le sanctuaire de la vérité",
+      "monumentName03": "Wat Chedi Luang",
+
+      "monument01": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/fa/67/3c/temple-of-the-reclining.jpg?w=1200&h=-1&s= 1",
+      "monument02": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/b9/7f/89/photo0jpg.jpg?w=1200&h=-1&s=1",
+      "monument03": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/f3/be/75/restored-ruin-of-the.jpg?w=1200&h=-1&s= 1"
+       ,
+      "date01": "1832",
+      "date02": "1981",
+      "date03": "14 ème siècle",
+      
+      "recette01": [
+        "400 g de riz gluant",
+        "poulet",
+        "échalotes",
+        "menthe",
+        "coriandre",
+        "jus de citron vert",
+        "nuoc mam",
+        "du sucre",
+        "piment haché",
+        "herbes hachées",
+        "feuilles de salade",
+        "herbes aromatiques",
+        "laab"
+      ],
+      "recette02": [
+        "2 cuillères à soupe d'huile végétale ou de crème de coco",
+        "1/4 tasse de pâte de curry vert",
+        "500 g de cuisses de poulet désossées, coupées en morceaux",
+        "400 ml de lait de coco",
+        "1 tasse d'aubergine thaï (petite aubergine ronde) coupée en 4",
+        "1/2 tasse de feuilles de basilic thaï entières",
+        "1/4 tasse de poivrons longs thaïlandais tranchés finement",
+        "2 feuilles de combava déchirées en 4",
+        "1 cuillère à soupe de sucre de palme",
+        "1 cuillère à soupe de sauce de poisson"
+      ],
+      "recette03": [
+        "2 poitrines de poulet",
+        "150 ml de lait de coco",
+        "4 cuillères à soupe de beurre de cacahuète",
+        "2 cuillères à soupe de sauce soja",
+        "2 cuillères à soupe de cassonade ou de miel",
+        "1 gousse d'ail",
+        "1 morceau de gingembre de 1 cm",
+        "3 cuillères à soupe. cuillères à soupe d'huile de tournesol",
+        "1 c. de curry en poudre",
+        "1 c. à soupe de maizena",
+        "Coriandre"
+      ]
+    },
+    {
+      "id": 6,
+      "pays": "New York",
+
+      "image01": "https://images.pexels.com/photos/1525612/pexels-photo-1525612.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/2168974/pexels-photo-2168974.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/2168975/pexels-photo-2168975.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+
+      "foodName01": "Cheeseburger",
+      "foodName02": "Poulet Buffalo",
+      "foodName03": "Macaroni au fromage",
+      
+      "food01": "https://www.club-sandwich.net/images/photoarticles/burger-us-pb.jpg",
+      "food02": "https://www.cnewyork.net/wp-content/uploads/2020/07/recette-buffalo-chicken-wings.jpg",
+      "food03": "https://img.mesrecettesfaciles.fr/2019-08/hot-dog-16537-1000x500.jpg",
+
+      "story01": "La Liberté éclairant le monde1,2 (en anglais : Liberty Enlightening the World)3, ou simplement Liberté, plus connue sous le nom de statue de la Liberté, est l'un des monuments les plus célèbres des États-Unis. Cette statue monumentale est située à New York, sur la Liberty Island, au sud de Manhattan, à l'embouchure de l'Hudson et à proximité d'Ellis Island.",
+      "story02": "L'Empire State Building est un gratte-ciel de style Art déco situé dans l'arrondissement de Manhattan, à New York. Il est situé dans le quartier de Midtown au 350 de la 5ᵉ Avenue, entre les 33ᵉ et 34ᵉ rues. Inauguré le 1ᵉʳ mai 1931, il mesure 381 mètres et compte 102 étages.",
+      "story03": "Le parc fut créé en 1857 suite à la volonté de la population qui souhaitait un espace vert dans la ville. En effet, au début des années 1800, New York est déjà une ville fortement peuplée avec environ 200 000 habitants en 1830. L'Etat décide alors de le construire parc sur un terrain en friche. Suite à un concours pour les plans du futur projet, Frederick Law Olmsted et Calvert Vaux sont retenus." ,
+
+      "monumentName01": "Statut de la Liberté",
+      "monumentName02": "Mémorial du 11 septembre",
+      "monumentName03": "Central Park",
+
+      "monument01": "https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&cs=tinysrgb&dpr=1&w =500",
+      "monument02": "https://images.pexels.com/photos/2190283/pexels-photo-2190283.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "monument03": "https://images.pexels.com/photos/946688/pexels-photo-946688.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+      ,
+      "date01": "septembre 1875",
+      "date02": "17 mars 1930",
+      "date03": "1858",
+        
+      "recette01": [
+        "2 livres de mandrin fraîchement moulu (au moins 80 % de maigre, alias 80/20)",
+        "1 cuillère à soupe d'oignon en poudre",
+        "1 cuillère à café de sel",
+        "1 cuillère à café de poivre noir fraîchement moulu",
+        "12 tranches de fromage américain de comptoir de charcuterie",
+        "6 gros pains à burger, de préférence faits maison, toastés si désiré"
+      ],
+      "recette02": [
+        "1/4 tasse de farine tout usage",
+        "1/4 cuillère à café de paprika",
+        "1/4 cuillère à café de poivre de Cayenne",
+        "1/4 cuillère à café de sel",
+        "10 ailes de poulet",
+        "huile pour friture",
+        "1/4 tasse de beurre",
+        "1/4 tasse de sauce piquante",
+        "1 trait de poivre noir moulu",
+        "1 trait d'ail en poudre"
+      ],
+      "recette03": [
+        "8 onces de macaronis au coude non cuits",
+        "2 tasses de fromage Cheddar fort râpé",
+        "1/2 tasse de parmesan râpé",
+        "3 tasses de lait",
+        "1/4 tasse de beurre",
+        "2 1/2 cuillères à soupe de farine tout usage",
+        "2 cuillères à soupe de beurre",
+        "1/2 tasse de chapelure",
+        "1 pincée de paprika"
+      ]
+    },
+    {
+      "id": 7,
+     "country": "Brésil",
+      "image01": "https://images.pexels.com/photos/10254833/pexels-photo-10254833.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/3021252/pexels-photo-3021252.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/10470133/pexels-photo-10470133.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+      ,
+
+      "foodName01": "coxine",
+      "foodName02": "feijoada",
+      "foodName03": "tourte d'abacaxi",
+
+      "nourriture01": "https://images.pexels.com/photos/7182998/pexels-photo-7182998.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "food02": "https://images.pexels.com/photos/5695874/pexels-photo-5695874.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "food03": "https://images.pexels.com/photos/5419172/pexels-photo-5419172.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+      ,
+      "story01": "Le Corcovado est l'un des nombreux reliefs de la ville de Rio de Janeiro. Il culmine à 704 mètres au-dessus du niveau de la mer. Il est célèbre pour abriter la statue du Christ Rédempteur, l'un des principaux symboles de la ville et la campagne, à son sommet, et pour offrir une vue sur toute la zone sud de la ville.",
+      "story02": "Situées à la frontière entre l'Argentine et le Brésil, ces célèbres chutes sont classées au patrimoine mondial de l'UNESCO depuis 1984 en tant que merveilles naturelles.",
+      "story03": "Vaste plaine traversée par le fleuve Amazone, cette région d'Amérique du Sud s'étend sur plusieurs pays (Colombie, Bolivie, Equateur...) et bien sûr le Brésil ! Rien que sur celui-ci, l'Amazonie couvre 60% du territoire ! Répartie sur plusieurs états du nord du pays, cette immense région verte est le poumon de notre chère planète",
+      
+      "monumentName01": "Pain de Sucre",
+      "monumentName02": "Saint Antoine de Lisbonne",
+      "monumentName03": "Pantao Do Lago Sul",
+
+      "monument01": "https://images.pexels.com/photos/6580703/pexels-photo-6580703.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "monument02": "https://images.pexels.com/photos/1203565/pexels-photo-1203565.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "monument03": "https://images.pexels.com/photos/6943410https://www.futuribles.com/media/base/main/ForetAmazonienne.jpg.560x300_q85_box-0%2C13%2C1000%2C548_crop_detail.jpg/pexels -photo-6943410.jpeg?auto=compresser&cs=tinysrgb&dpr=1&w=500"
+      ,
+      "Date": [
+        "1926-1931",
+        "",
+        ""
+      ],
+      "recette01": [
+        "1 1/2 livres de poitrines de poulet désossées et sans peau (environ 4 moitiés)",
+        "4 à 5 tasses de bouillon de poulet",
+        "1 carotte, coupée en deux",
+        "2 oignons moyens",
+        "2 feuilles de laurier",
+        "8 onces de fromage à la crème, ramolli",
+        "1 citron vert, jus",
+        "2 gousses d'ail",
+        "2 cuillères à soupe de beurre",
+        "Sel casher, au goût",
+        "Poivre à goûter",
+        "3 à 3 1/2 tasses de farine tout usage",
+        "2 gros oeufs",
+        "2 à 3 tasses de chapelure fine",
+        "Huile végétale, pour friture"
+      ],
+      "recette02": [
+      "1 livre de haricots noirs secs (trempés pendant la nuit)",
+      "1 cuillère à soupe d'huile d'olive",
+      "Bacon de 4 onces (couenne enlevée), coupé en dés",
+      "Côtes de porc de 1 livre, coupées en côtes individuelles",
+      "2 saucisses chorizo ​​mexicaines, tranchées",
+      "1 saucisse fumée, telle que linguica ou kielbasa, tranchée",
+      "1 gros oignon, haché",
+      "4 gousses d'ail hachées",
+      "3 tomates coupées en dés",
+      "1 cuillère à café de sel",
+      "1 cuillère à café de poivre noir moulu",
+      "3 feuilles de laurier",
+      "l'eau",
+      "riz blanc (pour servir)",
+      "farofa (pour servir)"
+      ],
+
+      "recette03": [
+        "150 g de sucre muscovado",
+        "100 g de beurre ramolli",
+        "4 œufs",
+        "250 ml de lait",
+        "300 g de farine",
+        "1 sachet de levure chimique",
+        "1/2 ananas frais",
+        "caramel liquide"
+  ]
+  
+}
+    
+]

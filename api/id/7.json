@@ -1,0 +1,37 @@
+{
+  "id": 7,
+      "country": "Brésil", 
+      "image01": "https://images.pexels.com/photos/10254833/pexels-photo-10254833.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/3021252/pexels-photo-3021252.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03":  "https://images.pexels.com/photos/10470133/pexels-photo-10470133.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+     
+      "foodName01": "Coxinha",
+      "foodName02": "Feijoada",
+      "foodName03": "Torta de abacaxi",
+
+      "food01": "https://images.pexels.com/photos/7182998/pexels-photo-7182998.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "food02": "https://images.pexels.com/photos/5695874/pexels-photo-5695874.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "food03": "http://got-voyage-culinaire.com/wp-content/uploads/2017/03/P9298064-360x240.jpg",
+      
+      "story01": "Le Corcovado est une montagne de la baie de Rio-de-Janeiro, une des principales villes du Brésil. Il est connu car il est surmonté depuis le milieu du XXe siècle par la célèbre statue du Christ rédempteur qui domine la ville. On confond souvent le Corcovado et la statue, mais le premier est bien le nom d'un pic rocheux situé en plein centre ville, le deuxième étant l'oeuvre d'art.",
+      "story02": "Le mont du Pain de Sucre, ou simplement le Pain de Sucre (Pão de Açúcar en portugais), est un monolithe et un inselberg granitique situé dans la ville de Rio de Janeiro au Brésil. Il culmine à 396 mètres d'altitude et est accessible par un téléphérique. ",
+      "story03": "Ipanema est un quartier aisé, chic et branché de la zone sud de la ville de Rio de Janeiro, au Brésil. Il est bordé par le très chic quartier de Leblon à l'ouest, Lagoa Rodrigo de Freitas au nord qui le sépare du quartier de Lagoa, du quartier d'Arpoador à l'est et l'océan Atlantique au sud. Son nom est un mot guarani signifiant « mauvaises eaux ». ",
+
+      "monumentName01": "Le Corcovado",
+      "monumentName02": "Le Pain de Sucre",
+      "monumentName03": "Ipanema",
+
+      "monument01": "https://images.pexels.com/photos/6580703/pexels-photo-6580703.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "monument02": "https://images.pexels.com/photos/351283/pexels-photo-351283.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "monument03": "https://images.pexels.com/photos/1118877/pexels-photo-1118877.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+     
+      "date": [
+      "1926-1931",
+      "",
+      ""
+      ],
+      "recipe01": "La coxinha (traduction : petite [cuisse] de poulet) est un aliment populaire du Brésil qui consiste en de la viande de poulet hachée ou déchiquetée, recouverte de pâte et façonnée en une forme ressemblant à une larme, panée et frite.",
+      "recipe02": "La feijoada est un plat très populaire au Brésil et au Portugal, à base de haricots (feijão) et généralement de viande de porcLa feijoada brésilienne est traditionnellement servie accompagnée de riz, de farofa (farine de manioc torréfiée), de couve à mineira (du chou vert coupé en julienne et revenu dans le beurre), de torresmo, des frites de manioc et de fines tranches d'oranges, apportant un goût acidulé et aigre-doux.",
+      "recipe03": "Le brésil est le deuxième producteur mondial d’ananas, normal donc qu’on le retrouve ici sur tout les étales et sous toutes ses formes : gâteaux, beignets, salades de fruits, smoothies … Aujourd’hui on vous présente une recette de dessert qui sublime le goût de ce fruit exotique !Nous, nous avons tout simplement adoré le moelleux du gâteau, le juteux du fruit et le gourmand du caramel ! Bref, un pur délice !"
+     
+    }

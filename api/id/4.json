@@ -1,0 +1,41 @@
+{
+  "id": 4,
+      "country": "Australie", 
+      "image01": "https://images.pexels.com/photos/2097616/pexels-photo-2097616.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/3567163/pexels-photo-3567163.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/4993166/pexels-photo-4993166.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+        
+      "foodName01": "Tarte à la viande “aussie”",
+      "foodName02": "Lamington",
+      "foodName03": "Witchetty grub",
+
+      "food01": "https://i.pinimg.com/564x/49/ac/c2/49acc2b39d67025c5fd96f94a14dfdfb.jpg",
+      "food02": "https://www.196flavors.com/wp-content/uploads/2013/05/lamington-2.jpg",
+      "food03": "https://www.demotivateur.fr/images-buzz/10043/3583067725_ece7564305_b.jpg",
+      
+      "story01": "Inauguration en grande pompe en 1973 par la reine Elisabeth II. Sept ans apres le depart de Jorn Utzon, l'opera est acheve. En 1973, la reine Elisabeth II l'inaugure officiellement, en grande pompe, avec feux d'artifice et la Neuvieme symphonie de Beethoven en fond sonore" ,
+      "story02": "Le phare est le plus puissant d'Australie. Il a une portée de 27 miles marins, soit 50 km. Le cap a été appelé ainsi par le capitaine James Cook le 15 mai 1770 en hommage à John Byron qui avait fait le tour du monde sur son navire le HMS Dolphin entre 1764 et 1766." ,
+      "story03": "Le Newcastle Memorial Walk a été inauguré en 2015 pour commémorer le 100e anniversaire du débarquement de l'ANZAC à Gallipoli. En plus d'honorer les sacrifices consentis par les soldats australiens pendant la Première Guerre mondiale, cette date marque également le début de la fabrication de l'acier à Newcastle ; la promenade commémorative de l'ANZAC a été construite avec 64 tonnes d'acier inoxydable pour cette raison." ,
+
+      "monumentName01": "Opéra de Sydney",
+      "monumentName02": "Sydney Harbour Bridge",
+      "monumentName03": "Pont goodwill",
+
+      "monument01": "https://images.pexels.com/photos/2193300/pexels-photo-2193300.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260",
+      "monument02": "https://images.pexels.com/photos/3569263/pexels-photo-3569263.jpeg?auto=compress&cs=tinysrgb&dpr=3&h=750&w=1260",  
+      "monument03": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/64/5d/9c/looking-south-along-the.jpg?w=1200&h=-1&s=1",
+      
+      "date01": "2 mars 1959",
+      "date02": "15 mai 1770",
+      "date03": "28 juillet 1923",
+      
+      "recipe01": [
+        "La culture britannique est toujours bien présente en Australie et s’exprime à travers la traditionnelle tarte couverte à la viande que l’on peut retrouver aussi bien en Grande-Bretagne qu’aux États-Unis. Seulement, l’Australie lui apporte un petit twist en préparant la garniture de viande dans une sauce à base de tomate, de sauce barbecue et de Vegemite, une pâte brune à base de levure, réel emblème de la gastronomie du pays."
+      ],
+      "recipe02": [ 
+        "Le Lamington est une icône australienne si bien qu’il existe une journée nationale pour l’honorer. Composé d’un carré de gâteau éponge, qui est recouvert d’une couche de glaçage au chocolat et roulé dans de la noix de coco râpée déshydratée. Au Queensland, d’où provient la recette, ils sont encore préparés de façon traditionnelle. À Victoria et au Sud de l’Australie, ils sont fourrés à la confiture, alors que dans l’Ouest de l’Australie, ils sont fourrés à la crème Ce dessert aurait été créé par le chef cuisinier de Lord Lamington, gouverneur de Bombay au XXe siècle."
+      ],
+      "recipe03": [
+        "Pour les plus aventureux d’entre vous, osez le Witchetty grub, le plat le plus ancien de l’île puisqu’il est consommé par les aborigènes depuis des centaines d’années. Au milieu du désert australien vit une larve qui grandit dans les troncs des arbres. Pouvant mesurer plus d’une dizaine de centimètres, il se mange bien grillé et on assure là-bas que son goût est similaire au poulet. C’est ce qu’ils disent toujours…"
+  ]
+}

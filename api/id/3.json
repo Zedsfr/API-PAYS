@@ -1,0 +1,39 @@
+{
+  "id": 3,
+      "country": "Jamaïque", 
+      "image01": "https://images.pexels.com/photos/6473805/pexels-photo-6473805.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image02": "https://images.pexels.com/photos/5005126/pexels-photo-5005126.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "image03": "https://images.pexels.com/photos/5180526/pexels-photo-5180526.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+        
+      "foodName01": "Jerk Chicken",
+      "foodName02": "Riz et pois jamaïcains",
+      "foodName03": "Aki et morue salée",
+      
+      "food01": "https://1.bp.blogspot.com/-nSWEuux8iko/Xw4067EKgPI/AAAAAAABQE8/NWvVw7stwSYT4e39V0eSb0a2habrFPd9ACLcBGAsYHQ/s660/poulet-jerk-jamaicain-ou-jerk-chicken.jpg",
+      "food02": "https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F9%2F2016%2F02%2Fjamaican-rice-and-peas-xl-recipe2017.jpg",
+      "food03": "https://www.seriouseats.com/thmb/zw3MLLp7KeCZeqgblOnsnJ2fug0=/1500x1125/filters:fill(auto,1)/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__2020__09__20200829-saltfish-ackee-vicky-wasik-1-f066e2f6aa5e4ebb84637cfcec31eb5f.jpg"
+      ,
+      "story01": "Marley s'installe alors à Kingston, au 56 Hope Road. Dans cette ancienne bâtisse coloniale qu'il rachète en 1975, il y installe son label, Tuff Gong, et le studio où il enregistrera ses albums en solo, le Tuff Gong Studio. ... Six ans après sa mort, la maison devient le Musée Bob Marley en 1987.",
+      "story02": "Le musée Bob Marley ou Island House (Bob Marley museum, en anglais) de Kingston, capitale de la Jamaïque, est la maison du xixe siècle de style colonial, de la légende rasta internationale du reggae Bob Marley (1945-1981). Cette résidence principale jamaïcaine, et studio d'enregistrement mythique Tuff Gong Studio, du label musical Tuff Gong, où il vie de 1970 à sa disparition en 1981, est un musée consacré à l'artiste depuis 1985, et siège de sa Fondation Bob Marley.",
+      "story03": "Nine Miles est une ville de Jamaïque, située dans la paroisse de Saint Ann. Elle est mondialement connue comme lieu ou est né et où repose Bob Marley (1945-1981), la légende du reggae.",
+
+      "monumentName01": "Rastafari Indigenous Village",
+      "monumentName02": "Bob Marley Museum",
+      "monumentName03": "Nine Miles",
+      
+      "monument01": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/03/60/4e/bob-marley-museum.jpg?w=1200&h=-1&s=1",
+      "monument02": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/87/b5/14/acceso-a-nine-miles.jpg?w=1200&h=-1&s=1",
+      "monument03": "https://media-cdn.tripadvisor.com/media/photo-s/18/f8/8a/15/rastafari-indigenous.jpg"
+      ,
+      "date01": "1985",
+
+      "recipe01": [ 
+      "Le poulet à la Jerk et un délicieux plat typique mariné à la jamaïcaine. Le poulet est mariné toute une nuit avec des épices et du piment, ce qui donne cette saveur particulière. La cuisson se fait principalement au barbecue mais évidement on peut utiliser le four si on n'a pas de barbecue. Il faut un dosage précis des épices et bien souvent les recettes sont propres à chacun et secrètes."
+      ],
+      "recipe02": [
+        "Cette recette jamaïcaine de riz et pois est le MEILLEUR côté caribéen par excellence et authentique avec du riz parfaitement pelé et de délicieux haricots rouges avec un soupçon de saveur de noix de coco et des épices à profusion. Il accompagne parfaitement le poulet ragoût jamaïcain, les queues de boeuf jamaïcaines, le poulet jamaïcain jerk et les plantains frits"
+      ],
+      "recipe03": [ 
+      "L'aki (Blighia sapida) est le fruit national de la Jamaïque. Il a été importé du Ghana dans les Caraïbes avant 1725, l'aki étant un autre nom pour le peuple akan, Akyems.La morue salée, quant à elle, a été introduite en Jamaïque pour les esclaves comme source de protéines durables et peu coûteuses."
+  ]
+}
